@@ -19,7 +19,9 @@ https://github.com/intel/mavlink-router
 https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md
 
 `sudo apt install hostapd dnsmasq iptables-persistent
+
 sudo systemctl unmask hostapd
+
 sudo systemctl enable hostapd`
 
 `sudo nano /etc/dhcpcd.conf`
